@@ -54,7 +54,7 @@
 
 ### 🌍 Connect With Me
 - 💼 LinkedIn: (www.linkedin.com/in/anusha-santra-483b93297)
-- 📧 Email: (anushasantra18@gmail.com)
+
 
 ---
 
